@@ -1,0 +1,73 @@
+GET /bookings/_mapping
+{
+  "bookings_v1796831918291": {
+    "mappings": {
+      "properties": {
+        "booking_date": {
+          "type": "date",
+          "format": "yyyy-MM-dd"
+        },
+        "created_at": {
+          "type": "date"
+        },
+        "description": {
+          "type": "text",
+          "analyzer": "russian"
+        },
+        "id": {
+          "type": "integer"
+        },
+        "priority": {
+          "type": "keyword"
+        },
+        "status": {
+          "type": "keyword"
+        },
+        "title": {
+          "type": "text",
+          "fields": {
+            "raw": {
+              "type": "keyword",
+              "ignore_above": 256
+            }
+          },
+          "analyzer": "russian"
+        },
+        "workplace_id": {
+          "type": "integer"
+        },
+        "workplace_title": {
+          "type": "text",
+          "analyzer": "russian"
+        }
+      }
+    }
+  }
+}
+
+POST /bookings/_analyze
+{
+  "tokens": [
+    {
+      "token": "форм",
+      "start_offset": 0,
+      "end_offset": 5,
+      "type": "<ALPHANUM>",
+      "position": 0
+    },
+    {
+      "token": "форм",
+      "start_offset": 6,
+      "end_offset": 11,
+      "type": "<ALPHANUM>",
+      "position": 1
+    },
+    {
+      "token": "форм",
+      "start_offset": 12,
+      "end_offset": 18,
+      "type": "<ALPHANUM>",
+      "position": 2
+    }
+  ]
+}

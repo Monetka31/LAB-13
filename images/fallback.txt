@@ -1,0 +1,25 @@
+OpenSearch остановлен (порт 59200).
+GET /api/search?q=форму
+HTTP 200
+X-Search-Engine: postgres
+{
+  "query": "форму",
+  "engine": "postgres",
+  "total": 1,
+  "took_ms": 1015,
+  "message": null,
+  "results": [
+    {
+      "id": 2,
+      "title": "Заполнить форму бронирования",
+      "description": "Подтверждение на почту сотрудника",
+      "status": "in_progress",
+      "priority": "medium",
+      "workplace_id": 1,
+      "workplace_title": "Место А-101",
+      "booking_date": "2026-10-10",
+      "score": null,
+      "highlight": {}
+    }
+  ]
+}
