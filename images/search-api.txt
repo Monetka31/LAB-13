@@ -1,0 +1,27 @@
+GET /api/search?q=форма&workplace_id=1&limit=2
+HTTP 200
+X-Search-Engine: opensearch
+X-Total-Count: 1
+{
+  "query": "форма",
+  "engine": "opensearch",
+  "total": 1,
+  "took_ms": 5,
+  "message": null,
+  "results": [
+    {
+      "id": 2,
+      "title": "Заполнить форму бронирования",
+      "description": "Подтверждение на почту сотрудника",
+      "status": "in_progress",
+      "priority": "medium",
+      "workplace_id": 1,
+      "workplace_title": "Место А-101",
+      "booking_date": "2026-10-10",
+      "score": 5.451,
+      "highlight": {
+        "title": "Заполнить <mark>форму</mark> бронирования"
+      }
+    }
+  ]
+}
